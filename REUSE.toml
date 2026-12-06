@@ -1,0 +1,26 @@
+version = 1
+SPDX-PackageName = "EasedUP Skills"
+SPDX-PackageSupplier = "EasedUP <https://easedup.com>"
+SPDX-PackageDownloadLocation = "https://github.com/easedup/skills"
+
+# Default: skills (SKILL.md prose and references), specs, docs and manifests
+# are CC BY 4.0.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 EasedUP"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Executable code bundled inside skills (scripts) is Apache-2.0.
+[[annotations]]
+path = [
+  "skills/**/scripts/**",
+  "**/*.py",
+  "**/*.js",
+  "**/*.mjs",
+  "**/*.ts",
+  "**/*.sh",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 EasedUP"
+SPDX-License-Identifier = "Apache-2.0"
