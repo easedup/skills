@@ -2,6 +2,7 @@
 name: rubric-builder
 version: 1.1.0
 released: 2026-08-16
+group: assessment
 description: >
   Builds a criteria-based marking rubric with 3–5 criteria and descriptors
   drawn directly from achievement descriptor language, so two different

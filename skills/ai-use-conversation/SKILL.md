@@ -2,6 +2,7 @@
 name: ai-use-conversation
 version: 1.0.0
 released: 2026-09-13
+group: assessment
 description: >
   Helps a teacher respond to suspected undisclosed AI use in a student's own
   submitted work — a fair, non-accusatory conversation plan built around the

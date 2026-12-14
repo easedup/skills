@@ -2,6 +2,7 @@
 name: differentiation-reviewer
 version: 1.1.0
 released: 2026-08-16
+group: differentiation
 description: >
   Audits an existing lesson plan or unit against AITSL Standard 1.5 for
   differentiation and inclusion gaps — support, extension, EAL/D, and

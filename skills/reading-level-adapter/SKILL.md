@@ -2,6 +2,7 @@
 name: reading-level-adapter
 version: 1.0.0
 released: 2026-09-13
+group: differentiation
 description: >
   Rewrites a text, passage, or set of instructions to reduce its language
   demand — shorter sentences, higher-frequency vocabulary, defined technical

@@ -2,6 +2,7 @@
 name: slide-deck
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Builds a structured lesson presentation from a lesson plan or unit content
   — a slide-by-slide outline with speaker notes covering what to show and

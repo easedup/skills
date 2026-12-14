@@ -2,6 +2,7 @@
 name: pbl-unit
 version: 1.1.0
 released: 2026-08-16
+group: inquiry
 description: >
   Creates a complete project-based learning (PBL) unit structured around a
   driving question, real-world context, inquiry phases, milestones, and a

@@ -2,6 +2,7 @@
 name: report-comment
 version: 1.1.0
 released: 2026-08-16
+group: communication
 description: >
   Drafts personalised student report comments in the teacher's own voice,
   grounded in real achievement standards. Requires the teacher's

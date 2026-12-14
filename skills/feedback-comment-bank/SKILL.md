@@ -2,6 +2,7 @@
 name: feedback-comment-bank
 version: 1.1.0
 released: 2026-08-16
+group: assessment
 description: >
   Generates a reusable bank of written feedback phrases, organised by rubric
   criterion and grade band, grounded in the rubric or achievement standards

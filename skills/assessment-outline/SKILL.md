@@ -2,6 +2,7 @@
 name: assessment-outline
 version: 1.1.0
 released: 2026-08-16
+group: assessment
 description: >
   Writes a formal assessment task outline — task description, conditions,
   mode, curriculum links, and a pointer to the rubric — clear enough for a

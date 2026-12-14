@@ -2,6 +2,7 @@
 name: voice-style-capture
 version: 1.1.0
 released: 2026-08-16
+group: communication
 description: >
   Learns a teacher's written voice from writing samples so report comments
   and parent communications sound like the teacher wrote them, not like a

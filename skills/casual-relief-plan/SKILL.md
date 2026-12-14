@@ -2,6 +2,7 @@
 name: casual-relief-plan
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Builds a complete, self-contained day pack for a casual or relief teacher —
   full timetable, per-lesson notes and tasks, student welfare information

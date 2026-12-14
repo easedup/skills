@@ -2,6 +2,7 @@
 name: ibl-unit
 version: 1.1.0
 released: 2026-08-16
+group: inquiry
 description: >
   Creates a complete inquiry-based learning (IBL) unit structured around a
   central inquiry question, a five-phase inquiry cycle, and student-generated

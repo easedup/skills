@@ -2,6 +2,7 @@
 name: parent-curriculum-explainer
 version: 1.1.0
 released: 2026-08-16
+group: communication
 description: >
   Translates curriculum content descriptions and achievement standards into
   plain English for families — what students are learning, why it matters,

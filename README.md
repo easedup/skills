@@ -44,6 +44,9 @@ The frontmatter requires two fields:
 - `name` — a unique identifier for the skill (lowercase, hyphens for spaces)
 - `description` — a complete description of what the skill does and when to use it
 
+Optionally add `group` — one of `planning`, `assessment`, `communication`, `inquiry`,
+`differentiation` or `professional-practice` — which the EasedUP catalog uses to filter and tag skills.
+
 Place the folder at `skills/<name>/`. You don't need a per-skill licence file, because
 [REUSE.toml](REUSE.toml) covers every skill. See [CONTRIBUTING.md](CONTRIBUTING.md) before opening
 a PR.

@@ -2,6 +2,7 @@
 name: parent-comms
 version: 1.1.0
 released: 2026-08-16
+group: communication
 description: >
   Drafts parent-facing communications in the teacher's own voice — class
   newsletters, excursion/event notes, learning updates, end-of-term

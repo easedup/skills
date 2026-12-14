@@ -2,6 +2,7 @@
 name: unit-outline
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Creates a high-level unit outline — scope and sequence, big ideas, essential
   questions, curriculum links, and assessment overview — before committing to

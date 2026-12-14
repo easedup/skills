@@ -2,6 +2,7 @@
 name: unit-of-work
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Expands a confirmed unit outline into a complete, ready-to-teach unit of
   work with every lesson planned in full detail. Trigger when a teacher has

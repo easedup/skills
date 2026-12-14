@@ -2,6 +2,7 @@
 name: student-task-sheet
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Translates a teacher's lesson plan or assessment task into a clear,
   student-facing document students can work from independently — instructions,

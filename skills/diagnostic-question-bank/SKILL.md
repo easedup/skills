@@ -2,6 +2,7 @@
 name: diagnostic-question-bank
 version: 1.0.0
 released: 2026-09-13
+group: assessment
 description: >
   Builds a bank of diagnostic (hinge) multiple-choice questions for a single
   concept, where every wrong answer is mapped to a specific, named

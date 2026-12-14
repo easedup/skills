@@ -2,6 +2,7 @@
 name: assessment-schedule
 version: 1.1.0
 released: 2026-08-16
+group: assessment
 description: >
   Creates a term or year assessment schedule — a chronological overview of
   every assessment task, when it occurs, what mode it uses, and which

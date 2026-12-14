@@ -2,6 +2,7 @@
 name: accreditation-evidence-builder
 version: 1.0.0
 released: 2026-09-14
+group: professional-practice
 description: >
   Helps a teacher prepare and submit an initial accreditation application —
   moving from Provisional/Graduate to Proficient/Full registration, or
