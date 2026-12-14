@@ -2,6 +2,7 @@
 name: exit-ticket
 version: 1.1.0
 released: 2026-08-16
+group: assessment
 description: >
   Generates a short end-of-lesson formative check — written response,
   multiple choice, discussion prompt, or self-assessment — tied directly to

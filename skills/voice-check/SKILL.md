@@ -2,6 +2,7 @@
 name: voice-check
 version: 1.0.0
 released: 2026-08-24
+group: communication
 description: >
   Generic final pass that strips AI writing tells and generic phrasing from
   the teacher's own outgoing text — anything this session drafts for a

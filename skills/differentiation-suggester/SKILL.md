@@ -2,6 +2,7 @@
 name: differentiation-suggester
 version: 1.1.0
 released: 2026-08-16
+group: differentiation
 description: >
   Generates a curriculum-grounded menu of differentiation options —
   support, extension, EAL/D/ELL, and specific learning needs — before a

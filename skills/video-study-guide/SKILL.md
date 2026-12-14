@@ -2,6 +2,7 @@
 name: video-study-guide
 version: 1.0.0
 released: 2026-09-13
+group: planning
 description: >
   Turns a video transcript into a study guide — a chunked summary, key
   vocabulary, recall and higher-order comprehension questions, and a

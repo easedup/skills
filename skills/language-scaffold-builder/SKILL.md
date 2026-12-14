@@ -2,6 +2,7 @@
 name: language-scaffold-builder
 version: 1.0.0
 released: 2026-09-13
+group: differentiation
 description: >
   Builds a full language-scaffold pack for students learning English
   alongside the curriculum — a bilingual-ready vocabulary glossary with

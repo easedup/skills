@@ -2,6 +2,7 @@
 name: retrieval-practice-quiz
 version: 1.0.0
 released: 2026-09-13
+group: assessment
 description: >
   Builds a low-stakes, spaced quiz that deliberately pulls items from
   content taught across several past weeks — not just this lesson — with

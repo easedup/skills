@@ -2,6 +2,7 @@
 name: lesson-planner
 version: 1.1.0
 released: 2026-08-16
+group: planning
 description: >
   Creates a single complete, curriculum-aligned lesson plan — lesson goals,
   success criteria, a teaching sequence, differentiation, resources, and
